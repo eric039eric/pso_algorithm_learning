@@ -8,7 +8,7 @@ d=3; % 維度是3 [a1,a2,b]
 t=-10:0.01:10; % 迭代
 y=0.7*exp(-0.4*t)+1; % y 的函式
 % cost_func=mean((y-y_head)^2); % 定義 cost function
-y_head=0.688.*exp(-0.4*t)+1.03;
+y_head=0.688.*exp(-0.4*t)+1.03; % 預測的 y_head (擬合模型)
 
 % 參數設定
 w=1; % 慣性權重
