@@ -21,3 +21,23 @@
 (2)更新群體最佳解
 
 以上初始化的部分使用for、if條件判斷式，就可以完成初始化設定。
+
+
+## 12/14 | 更新粒子的速度、位置向量
+今天我嘗試寫更新粒子速度與位置的程式邏輯，但目前我認為我寫的程式碼看起來怪怪的:
+
+```MATLAB=94
+%% 更新速度、位置向量
+
+for i=1:N
+    v1=w*particle(i).vel+c1*r1.*(empty_particle.best.pos(i)-particle(i).pos)+c2*r2.*(g_best(i)-empty_particle.pos);
+    
+    
+    x1=particle(i).pos+v(i);
+
+end
+
+v1
+x1
+```
+這裡我寫的程式碼內容輸出的結果跟我自己預期的不同，workspace裡面也沒有顯示計算出來的 v1、x1 出來，所以我認為我在撰寫更新速度位置的程式還需要再改進。
