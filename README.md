@@ -41,3 +41,15 @@ v1
 x1
 ```
 這裡我寫的程式碼內容輸出的結果跟我自己預期的不同，workspace裡面也沒有顯示計算出來的 v1、x1 出來，所以我認為我在撰寫更新速度位置的程式還需要再改進。
+
+### 輸出的圖案
+workspace:
+<img width="375" height="714" alt="image" src="https://github.com/user-attachments/assets/c7ec36e2-a36f-47fa-bf19-2c3b90fffbc7" />
+
+變數的部分:
+<img width="380" height="294" alt="image" src="https://github.com/user-attachments/assets/bf78f0b7-9413-4272-a747-573741832ef7" />
+<img width="381" height="211" alt="image" src="https://github.com/user-attachments/assets/7c3b6ef6-6a5f-4319-9597-712ad2030c0a" />
+50x1的矩陣:
+<img width="379" height="468" alt="image" src="https://github.com/user-attachments/assets/84c28f19-bd8d-4c59-8912-9ab4f4fbb243" />
+
+總之，跟我結果的預期完全不一樣，這代表我必須要再把前面初始化的程式以及後續的更新部分要再更改。
