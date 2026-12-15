@@ -53,3 +53,9 @@ workspace:
 <img width="379" height="468" alt="image" src="https://github.com/user-attachments/assets/84c28f19-bd8d-4c59-8912-9ab4f4fbb243" />
 
 總之，跟我結果的預期完全不一樣，這代表我必須要再把前面初始化的程式以及後續的更新部分要再更改。
+
+## 12/15 | 調整粒子更新與成本函式
+
+- 今天我把三參數 PSO 練習裡的速度、位置更新改成用矩陣一次處理 50 顆粒子，並嘗試在更新後套用速度和位置的上下限。
+- 我整理了兩版成本函式，用參考曲線和預測曲線的均方誤差（MSE）來計算成本：[cost_func_1215.m](pso/1215/cost_func_1215.m)、[cost_func_1215_2(2).m](pso/1215/cost_func_1215_2%282%29.m)。
+- 目前主程式還沒跟 `objFunc` 接好，更新位置後也還沒重新評分、更新個體最佳解（pbest）和群體最佳解（gbest），所以整套 PSO 還沒跑通。
